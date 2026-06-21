@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700&family=Noto+Serif+SC:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Noto Sans SC', system-ui, sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+.font-serifsc {
+  font-family: 'Noto Serif SC', Georgia, serif;
+}
+
+.font-sanssc {
+  font-family: 'Noto Sans SC', system-ui, sans-serif;
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', Consolas, monospace;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #94a3b8;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(16px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInDown {
+  0% { opacity: 0; transform: translateY(-16px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+@keyframes slideInRight {
+  0% { opacity: 0; transform: translateX(40px); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes pulseGlow {
+  0%, 100% { box-shadow: 0 0 8px rgba(212, 175, 55, 0.4); }
+  50% { box-shadow: 0 0 20px rgba(212, 175, 55, 0.7); }
+}
+
+.react-flow__node {
+  transition: all 0.2s ease;
+}
+
+.react-flow__handle {
+  width: 10px;
+  height: 10px;
+  background: #D4AF37;
+  border: 2px solid #fff;
+}
+
+.react-flow__edge-path {
+  stroke: #1B3A5C;
+  stroke-width: 2;
+}
+
+.react-flow__controls button {
+  background: #1B3A5C;
+  color: white;
+  border-color: #102337;
+}
+
+.react-flow__controls button:hover {
+  background: #162E49;
+}
